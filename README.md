@@ -8,7 +8,13 @@ Working of the flutter app on mobile.
 </p>
 
 Assignment2:
-Dart simple queries.
+Dart Basics(part1).
 <p float="left">
 <img width="556" height="376" alt="image" src="https://github.com/user-attachments/assets/0261733d-bf4c-4353-99b1-5d49fdeaeb03" />
+</p>
+
+Assignment3:
+Dart Basics(part2).
+<p float="left">
+
 </p>
