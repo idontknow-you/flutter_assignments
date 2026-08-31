@@ -60,4 +60,7 @@ void main() {
   print(fruitPrices['Mango']); //output 100
   print(fruitPrices.keys); //(Mango, Orange, Apple, Banana, Strawberry)
   print(fruitPrices.values); //(100, 80, 150, 50, 150)
+
+
+  //check readme of the repo for the output screenshots
 }
